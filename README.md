@@ -71,7 +71,9 @@ Several official projects are maintained outside of this repository. These proje
 
 ### Successors 
 
-- [Numz](https://github.com/zakarialaoui10/numz)
-- [Ufbr](https://github.com/zakarialaoui10/ufbr)
+- [Numz](https://github.com/zikojs/numz)
+- [Ufbr](https://github.com/zikojs/ufbr)
+
+
 
 
