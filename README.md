@@ -68,6 +68,8 @@ Several official projects are maintained outside of this repository. These proje
 `@zikojs/gsap`, `@zikojs/motion`
 - [Icons]() : 
     `@zikojs/lucide`
+    `@zikojs/fa`
+    `@zikojs/feather-icons`
 
 ### Successors 
 
