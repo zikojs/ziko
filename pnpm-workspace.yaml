@@ -17,3 +17,4 @@ catalog:
   "@rollup/plugin-terser": "^0.4.4"
   "rollup": ^4.65.0
   jsdom : latest
+  vitest-ai-reporter : latest

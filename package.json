@@ -35,7 +35,8 @@
     "@rollup/plugin-node-resolve": "catalog:",
     "@rollup/plugin-terser": "catalog:",
     "acorn": "catalog:",
-    "rollup": "catalog:"
+    "rollup": "catalog:",
+    "vitest-ai-reporter": "^0.0.3"
   },
   "devEngines": {
     "packageManager": {

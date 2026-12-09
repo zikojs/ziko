@@ -1,6 +1,6 @@
 {
   "name": "ziko",
-  "version": "2.0.0-rc.15",
+  "version": "2.0.0-rc.16",
   "description": "A versatile JavaScript library offering a rich set of Hyperscript Based UI components, advanced mathematical utilities, interactivity, animations, client-side routing and more ...",
   "keywords": [
     "front-end",
@@ -67,6 +67,7 @@
     "jsdom": "catalog:",
     "pdfkit": "^0.20.2",
     "rollup": "catalog:",
-    "vitest": "^5.0.5"
+    "vitest": "^5.0.5",
+    "vitest-ai-reporter" : "catalog:"
   }
 }

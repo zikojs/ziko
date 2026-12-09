@@ -15,6 +15,7 @@
 
 import { defineConfig } from 'vitest/config'
 import { resolve } from 'node:path'
+import AIReporter from 'vitest-ai-reporter'
 
 export default defineConfig({
   test: {
@@ -23,6 +24,7 @@ export default defineConfig({
 
     reporters: [
       'default',
+      new AIReporter(),
       [
         resolve('./pdf.js'),
         {
