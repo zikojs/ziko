@@ -17,7 +17,7 @@ npm i ziko
 
 ## Quick start
 ```
-nox create-ziko
+npx create-ziko
 ```
 
 ## ziko anatomy
