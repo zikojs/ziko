@@ -1,7 +1,7 @@
 
 import PDFDocument from 'pdfkit'
 import { createWriteStream, mkdirSync } from 'node:fs'
-import { dirname, relative, resolve } from 'node:path'
+import { dirname, relative, resolve } from 'node:path' 
 
 const COLORS = {
   passed: '#16a34a',
