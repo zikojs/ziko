@@ -1,5 +1,5 @@
 # ZikoJS
- 
+  
 **A JavaScript ecosystem for building interactive applications, tools, and experiences.**
 
 ZikoJS is a lightweight, modular JavaScript ecosystem built around a dependency-free core. It provides tools for DOM composition, fine-grained reactivity, mathematical computing, routing, and application development.
